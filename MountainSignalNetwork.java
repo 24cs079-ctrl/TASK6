@@ -40,6 +40,6 @@ public class MountainSignalNetwork {
         System.out.println(sb.toString());
         System.out.println(suitableTowers.size());
 
-        scanner.close();
+    
     }
 }
