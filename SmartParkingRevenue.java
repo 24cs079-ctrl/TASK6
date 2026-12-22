@@ -36,6 +36,6 @@ public class SmartParkingRevenue {
         System.out.println(count30 + " " + count50 + " " + count100);
         System.out.println(totalRevenue);
 
-        sc.close();
+    
     }
 }
